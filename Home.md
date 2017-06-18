@@ -41,6 +41,8 @@
 
 8. Project右上のAdd cardsを押下して、起票したPull requestを対応中に配置する。
 
+9. 分科会の時にPull requestで修正内容をチェックして、OKであれば分科会時にmasterにマージする。
+
 ### 課題管理
 1. Issuesに起票する。<br>
 
