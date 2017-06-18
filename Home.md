@@ -17,23 +17,34 @@
 コンフリクトが発生すると以下のメッセージが表示される。<br>
 `CONFLICT (content): Merge conflict in コンフリクトしたファイル名`<br>
 ローカルのファイルが中途半端にマージされた状態になっているため、手でソースを直す。<br>
-ソース修正後、以下のコマンドを実行する。<br>
+ソース修正後、addコマンドを実行する。<br>
 `git add コンフリクトを修正したファイル名`<br>
 （例）`git add ../index.html`<br>
+その後、commitコマンドを実行する。<br>
 `git commit`<br>
-※git commitコマンド後にviが起動した場合、:!qとキー入力して終了させる<br>
+※git commitコマンド後にviが起動した場合、:!qとキー入力してviを終了させる<br>
 　<br>
 コンフリクトが発生していない場合、または、上記でコンフリクトを修正してcommitした後は、githubにpushする。<br>
 `git push`<br>
 
-2. 上記で作成した個人ブランチでソース修正を行う。<br>
+2. 個人ブランチでソース修正を行う。<br>
 
-2. 個人ブランチにcommit、pushをする。
+3. 修正後、commit＆pushをする。
+
+4. GithubのPull requestのnew pull requestボタンを押下する。
+
+5. baseにmaster、compareに個人ブランチを指定する。
+
+6. Create Pull requestボタンを押下する。
+
+7. コメントを入力する必要があれば入力をして、Create Pull requestボタンを押下する。
+
+8. Project右上のAdd cardsを押下して、起票したPull requestを対応中に配置する。
 
 ### 課題管理
 1. Issuesに起票する。<br>
 
-2. Projectで起票したIssuesを未対応に配置する。<br>
+2. Project右上のAdd cardsを押下して、起票したIssuesを未対応に配置する。<br>
 ※対応必須の課題は「未対応（マスト）」に配置する。<br>
 
 ### 作業管理
