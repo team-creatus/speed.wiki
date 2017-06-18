@@ -2,11 +2,33 @@
 1. GitBashでspeedプロジェクトにcdする。<br>
 
 2. ローカルブランチを作成する<br>
-`git checkout -b speed-kato`<br>
-（ブランチ名はspeed-名前とする）<br>
+`git checkout -b kato`<br>
 
 3. githubにpushする<br>
-`git push origin speed-kato`<br>
+`git push origin kato`<br>
+
+### コード修正の手順
+1. 作業開始する前にmasterブランチを個人ブランチにマージする。<br>
+`git checkout master`<br>
+`git pull`<br>
+`git checkout kato`<br>
+`git merge master`<br>
+　<br>
+コンフリクトが発生すると以下のメッセージが表示される。<br>
+`CONFLICT (content): Merge conflict in コンフリクトしたファイル名`<br>
+ローカルのファイルが中途半端にマージされた状態になっているため、手でソースを直す。<br>
+ソース修正後、以下のコマンドを実行する。<br>
+`git add コンフリクトを修正したファイル名`<br>
+（例）`git add ../index.html`<br>
+`git commit`<br>
+※git commitコマンド後にviが起動した場合、:!qとキー入力して終了させる<br>
+　<br>
+コンフリクトが発生していない場合、または、上記でコンフリクトを修正してcommitした後は、githubにpushする。<br>
+`git push`<br>
+
+2. 上記で作成した個人ブランチでソース修正を行う。<br>
+
+2. 個人ブランチにcommit、pushをする。
 
 ### 課題管理
 1. Issuesに起票する。<br>
