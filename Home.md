@@ -53,3 +53,6 @@
 課題対応の場合、Projectの対応中のところに、未対応のIsuuesをD&Dで移動する。<br>
 その他の作業の場合、+ボタンから作業を追加する。<br>
 作業完了した場合、対応完了のところにD&Dで移動する。<br>
+
+### コミットとissueとpull requestの紐づけ
+コミットコメント内に、close #(issue番号)を含めると、pull requestでマージしたタイミングでissueがcloseされる。
